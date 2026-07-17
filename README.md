@@ -1,5 +1,12 @@
 ## Hi there 👋
 
+## Technical Skills
+
+* Languages: Go, Ruby, JavaScript
+* Frameworks: Ruby on Rails
+* Tools & Platforms: GitHub
+
+
 <!--
 **omoikane-fields/omoikane-fields** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
